@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON VOID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated star background -->
+  <canvas id="bg-stars"></canvas>
+
+  <div id="ui">
+    <div id="title">NEON VOID</div>
+    <div id="subtitle">// SURVIVE THE PULSE //</div>
+
+    <div id="game-wrap">
+
+      <!-- Main game canvas -->
+      <canvas id="game"></canvas>
+
+      <!-- HUD: Score & Level -->
+      <div id="hud">
+        <div class="hud-val" id="hud-score">
+          <span class="hud-label">SCORE</span>
+          <span id="score-num">0</span>
+        </div>
+        <div class="hud-val" style="text-align:right" id="hud-level">
+          <span class="hud-label">LEVEL</span>
+          <span id="level-num">1</span>
+        </div>
+      </div>
+
+      <!-- Start / Game Over Overlay -->
+      <div id="overlay" data-state="start">
+        <div class="overlay-title" id="ov-title">NEON VOID</div>
+        <div class="overlay-sub" id="ov-sub">
+          DODGE THE WALLS<br>
+          SURVIVE AS LONG AS POSSIBLE<br>
+          SPEED INCREASES EACH LEVEL
+        </div>
+        <button class="btn" id="ov-btn">ENTER THE VOID</button>
+        <div id="controls-hint">← → ARROW KEYS &nbsp;|&nbsp; A D KEYS &nbsp;|&nbsp; TOUCH DRAG</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
